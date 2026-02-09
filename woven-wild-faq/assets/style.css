@@ -1,0 +1,14 @@
+.ww-faq-container { margin: 20px 0; font-family: sans-serif; }
+.ww-faq-item { border-bottom: 1px solid #eee; }
+.ww-faq-question {
+    width: 100%; text-align: left; padding: 15px;
+    background: none; border: none; cursor: pointer;
+    display: flex; justify-content: space-between;
+    font-weight: bold; font-size: 1.1rem;
+}
+.ww-faq-answer {
+    max-height: 0; overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+.ww-faq-answer:not([hidden]) { max-height: 500px; }
+.ww-faq-content { padding: 0 15px 15px; color: #555; }
